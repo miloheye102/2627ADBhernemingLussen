@@ -9,7 +9,7 @@ if (leeftijd >= 18) {
 }
 
 //oef 2
-let getal = 0;
+let getal = 9;
 
 if (getal===0) {console.log('getal is nul ');
 }
@@ -159,6 +159,6 @@ let getlls=1-15
 for (let i = 0; i < getlls.length; i++) {
     console.log(i);
     
-    cons
+    
     
 }
